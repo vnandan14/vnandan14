@@ -3,7 +3,7 @@
 <p align="center">Final-year Computer Science Engineering student in Bengaluru, India</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/venktesh-nandan-8b828028a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:venkteshnandan09@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=venkteshnandan09@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/vnandan14?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 <hr />
@@ -88,7 +88,7 @@
 <table>
   <tr>
     <td>📧 <b>Email</b></td>
-    <td><a href="mailto:venkteshnandan09@gmail.com">venkteshnandan09@gmail.com</a></td>
+    <td><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=venkteshnandan09@gmail.com">venkteshnandan09@gmail.com</a></td>
   </tr>
   <tr>
     <td>📱 <b>Phone</b></td>
