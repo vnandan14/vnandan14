@@ -1,119 +1,103 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Venktesh%20Nandan&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Computer%20Vision&descSize=18&descAlignY=60" width="100%" alt="Venktesh Nandan, Full-Stack Developer, AI and Computer Vision" />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Undergraduate;React+%7C+Node.js+%7C+Java+%7C+Python;Open+to+Software+Engineer+Opportunities" alt="Computer Science undergraduate open to Software Engineer opportunities" />
-<br/>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/venktesh-nandan-8b828028a)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venkteshnandan09@gmail.com)
-[![Repositories](https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vnandan14?tab=repositories)
- 
-</div>
----
- 
-## 👨‍💻 About Me
- 
-I build full-stack web applications and computer vision solutions, with a strong foundation in Java, Python, and Data Structures & Algorithms.
- 
-- 🎓 **B.E. in Computer Science**, Atria Institute of Technology (2023 – 2027), CGPA: **8.05**
-- 💼 **Former Full Stack Web Development Intern** at GNCIPL
-- 📍 Bengaluru, Karnataka, India
-- 🎯 Open to entry-level **Software Engineer** opportunities
----
- 
-## 🛠️ Tech Stack
- 
-<div align="center">
-**Languages**
- 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js" alt="Python, Java, C++, JavaScript" />
-**Web Development**
- 
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flask" alt="HTML, CSS, React, Node.js, Express, Flask" />
-**Databases**
- 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase" alt="MySQL, PostgreSQL, MongoDB, Firebase, Supabase" />
-**AI / ML & Tools**
- 
-<img src="https://skillicons.dev/icons?i=opencv,git,github" alt="OpenCV, Git, GitHub" />
-</div>
-**Also:** SQL · REST APIs · Machine Learning · Deep Learning · Computer Vision · Pandas · NumPy · Matplotlib · Google Colab
- 
-**Core CS:** Data Structures · Algorithms · OOP · Operating Systems · Computer Networks
- 
----
- 
-## 💼 Experience
- 
-### Full Stack Web Development Intern · GNCIPL
-`June 2026 – August 2026` `Remote`
- 
-- ⚛️ Engineered **10+ responsive React.js components**, reducing page load time by **25%** across desktop and mobile viewports.
-- 🔗 Developed and shipped **15+ RESTful API endpoints** using Node.js, Express.js, and MongoDB, with JWT-based authentication and CRUD operations.
-- 🤝 Collaborated in a **4-person team** through Git/GitHub across **20+ code reviews**, reducing merge conflicts and improving code quality.
----
- 
-## 🚀 Featured Projects
- 
+<h1 align="center">Hi, I'm Venktesh Nandan 👋</h1>
+<h3 align="center">Full-Stack Developer &nbsp;|&nbsp; AI &amp; Computer Vision</h3>
+<p align="center">Final-year Computer Science Engineering student in Bengaluru, India</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/venktesh-nandan-8b828028a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:venkteshnandan09@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/vnandan14?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+</p>
+<hr />
+<h2>👨‍💻 About Me</h2>
+<p>I build full-stack web applications and computer vision solutions, with a strong foundation in Java, Python, and Data Structures &amp; Algorithms.</p>
+<ul>
+<li>🎓 <strong>B.E. in Computer Science</strong>, Atria Institute of Technology (2023 – 2027), CGPA: <strong>8.05</strong></li>
+<li>💼 <strong>Full Stack Web Development Intern</strong> at GNCIPL (June – August 2026)</li>
+<li>🎯 Open to entry-level <strong>Software Engineer</strong> opportunities</li>
+</ul>
+<hr />
+<h2>🛠️ Tech Stack</h2>
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🛒 CollegeSwap</h3>
-      <p align="center"><b>Student Marketplace Platform · 2026</b></p>
-      <ul>
-        <li>Supports <b>100+ product listings</b> to securely buy, sell, and exchange college items</li>
-        <li>JWT authentication, wishlist, and real-time chat with WebSockets</li>
-        <li>Cut average search/filter response time by <b>40%</b></li>
-      </ul>
-      <p align="center"><code>React 18</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Supabase</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">👁️ Third-Eye</h3>
-      <p align="center"><b>AI Visual Assistance System · 2025</b></p>
-      <ul>
-        <li>Helps visually impaired users identify obstacles instantly</li>
-        <li>Live object detection with <b>90%+ accuracy</b> at <b>15+ FPS</b></li>
-        <li>Audio proximity alerts with average obstacle-response time under <b>1 second</b></li>
-      </ul>
-      <p align="center"><code>Python</code> <code>OpenCV</code> <code>Flask</code> <code>Computer Vision</code></p>
-    </td>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java,cpp,js" height="40" alt="Python, Java, C++, JavaScript" /></td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3 align="center">🏥 Hospital Database Management System</h3>
-      <p align="center"><b>2025</b></p>
-      <ul>
-        <li>Manages <b>1,000+ patient records</b>, appointments, and doctor schedules</li>
-        <li>Parameterized queries for secure CRUD operations and SQL injection prevention</li>
-        <li>Role-based access for admins, doctors, and staff, reducing redundant data entry by <b>30%</b></li>
-      </ul>
-      <p align="center"><code>Java</code> <code>JDBC</code> <code>MySQL</code> <code>Servlets</code></p>
-    </td>
+    <td><b>Web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flask" height="40" alt="HTML, CSS, React, Node.js, Express, Flask" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase" height="40" alt="MySQL, PostgreSQL, MongoDB, Firebase, Supabase" /></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=opencv,git,github" height="40" alt="OpenCV, Git, GitHub" /></td>
+  </tr>
+  <tr>
+    <td><b>AI / ML &amp; Data</b></td>
+    <td>Machine Learning, Deep Learning, Computer Vision, Pandas, NumPy, Matplotlib, Google Colab</td>
+  </tr>
+  <tr>
+    <td><b>Core CS</b></td>
+    <td>Data Structures, Algorithms, OOP, Operating Systems, Computer Networks, SQL, REST APIs</td>
   </tr>
 </table>
----
- 
-## 🏆 Certifications & Achievements
- 
-| | Achievement |
-|---|---|
-| 📜 | **Oracle Cloud Infrastructure Generative AI Professional** |
-| ☁️ | **Introduction to Cloud** (IBM) |
-| 🥇 | **Winner**, Generative AI Workshop, for building and presenting an AI-driven solution |
-| 💡 | **Hackathons:** built practical software solutions with teams under time constraints |
-| ⚽ | **Sports captain:** won Spectra Fiesta Football and Fresher's Cup Cricket; runner-up in Vizphoria Football |
- 
----
- 
-## 📬 Contact Me
- 
-<div align="center">
-| | |
-|---|---|
-| 📧 **Email** | [venkteshnandan09@gmail.com](mailto:venkteshnandan09@gmail.com) |
-| 📱 **Phone** | +91 7321804678 |
-| 💼 **LinkedIn** | [linkedin.com/in/venktesh-nandan-8b828028a](https://www.linkedin.com/in/venktesh-nandan-8b828028a) |
- 
-**I'm always glad to talk about opportunities and collaborations.**
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="" />
-</div>
+<hr />
+<h2>💼 Experience</h2>
+<h3>Full Stack Web Development Intern · GNCIPL</h3>
+<p><code>June 2026 – August 2026</code> <code>Remote</code></p>
+<ul>
+<li>Engineered <strong>10+ responsive React.js components</strong>, reducing page load time by <strong>25%</strong> across desktop and mobile viewports.</li>
+<li>Developed and shipped <strong>15+ RESTful API endpoints</strong> using Node.js, Express.js, and MongoDB, with JWT-based authentication and CRUD operations.</li>
+<li>Collaborated in a <strong>4-person team</strong> through Git/GitHub across <strong>20+ code reviews</strong>, reducing merge conflicts and improving code quality.</li>
+</ul>
+<hr />
+<h2>🚀 Featured Projects</h2>
+<h3>🛒 <a href="https://github.com/vnandan14/college-swap">CollegeSwap: Student Marketplace Platform</a></h3>
+<p><code>React 18</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Supabase</code> · 2026</p>
+<ul>
+<li>Supports <strong>100+ product listings</strong> to securely buy, sell, and exchange college items.</li>
+<li>JWT authentication, wishlist, and real-time chat with WebSockets.</li>
+<li>Cut average search/filter response time by <strong>40%</strong>.</li>
+</ul>
+<h3>👁️ <a href="https://github.com/vnandan14/third-eye">Third-Eye: AI Visual Assistance System</a></h3>
+<p><code>Python</code> <code>OpenCV</code> <code>Flask</code> <code>Computer Vision</code> · 2025</p>
+<ul>
+<li>Helps visually impaired users identify obstacles instantly.</li>
+<li>Live object detection with <strong>90%+ accuracy</strong> at <strong>15+ FPS</strong>.</li>
+<li>Audio proximity alerts with average obstacle-response time under <strong>1 second</strong>.</li>
+</ul>
+<h3>🏥 <a href="https://github.com/vnandan14/hospital-management">Hospital Database Management System</a></h3>
+<p><code>Java</code> <code>JDBC</code> <code>MySQL</code> <code>Servlets</code> · 2025</p>
+<ul>
+<li>Manages <strong>1,000+ patient records</strong>, appointments, and doctor schedules.</li>
+<li>Parameterized queries for secure CRUD operations and SQL injection prevention.</li>
+<li>Role-based access for admins, doctors, and staff, reducing redundant data entry by <strong>30%</strong>.</li>
+</ul>
+<hr />
+<h2>🏆 Certifications &amp; Achievements</h2>
+<ul>
+<li>📜 <strong>Oracle Cloud Infrastructure Generative AI Professional</strong></li>
+<li>☁️ <strong>Introduction to Cloud</strong> (IBM)</li>
+<li>🥇 <strong>Winner</strong>, Generative AI Workshop, for building and presenting an AI-driven solution</li>
+<li>💡 <strong>Hackathons:</strong> built practical software solutions with teams under time constraints</li>
+<li>⚽ <strong>Sports captain:</strong> won Spectra Fiesta Football and Fresher's Cup Cricket; runner-up in Vizphoria Football</li>
+</ul>
+<hr />
+<h2>📬 Contact Me</h2>
+<table>
+  <tr>
+    <td>📧 <b>Email</b></td>
+    <td><a href="mailto:venkteshnandan09@gmail.com">venkteshnandan09@gmail.com</a></td>
+  </tr>
+  <tr>
+    <td>📱 <b>Phone</b></td>
+    <td>+91 7321804678</td>
+  </tr>
+  <tr>
+    <td>💼 <b>LinkedIn</b></td>
+    <td><a href="https://www.linkedin.com/in/venktesh-nandan-8b828028a">linkedin.com/in/venktesh-nandan-8b828028a</a></td>
+  </tr>
+</table>
+<p align="center"><i>Always glad to talk about opportunities and collaborations.</i></p>
  
